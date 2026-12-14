@@ -51,6 +51,5 @@ Computer Engineering Junior at **Mersin University** · Focused on **Embedded Sy
 ## Programs, Volunteering & Writing
 
 - **Türkiye Siber Vatan Programı** (Accepted) & **Hackviser** (Linux & Networking Fundamentals)
-- **Marmara University Data Analysis School** (Panel Data module — Accepted)
-- **TEV (Turkish Education Foundation)** Scholar, Volunteer & Mobile App Testing Team Member (2022 – Present)
+- **TEGV (Educational Volunteers Foundation of Türkiye)** — Mersin Learning Unit Volunteer
 - **Medium:** *Dijital Demans: Düşünmeyi ChatGPT'ye Devretmenin Sessiz Bedeli* (Dec 2025)
